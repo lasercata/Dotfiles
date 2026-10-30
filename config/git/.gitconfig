@@ -11,6 +11,8 @@
     path = ~/.git-codeberg.conf
 [includeIf "gitdir:~/git/ENSSAT/"]
     path = ~/.git-enssat.conf
+[includeIf "gitdir:~/git/github_ltg/"]
+    path = ~/.git-ltg.conf
 [cola]
     spellcheck = false
 [color]
