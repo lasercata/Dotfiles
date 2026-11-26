@@ -136,10 +136,10 @@ call plug#begin('~/.config/nvim/plugged')
         let g:airline#extensions#tabline#enabled = 1
         let g:airline_powerline_fonts = 1
 
-    "-Tmuxline
-    Plug 'edkolev/tmuxline.vim'
-        let g:airline#extensions#tmuxline#enabled = 1
-        let airline#extensions#tmuxline#snapshot_file = "~/.config/tmux/tmux-status-nvim.conf"
+    " "-Tmuxline
+    " Plug 'edkolev/tmuxline.vim'
+    "     let g:airline#extensions#tmuxline#enabled = 1
+    "     let airline#extensions#tmuxline#snapshot_file = "~/.config/tmux/tmux-status-nvim.conf"
 
     "-Nightfly colorscheme
     Plug 'bluz71/vim-nightfly-colors', { 'as': 'nightfly' }
