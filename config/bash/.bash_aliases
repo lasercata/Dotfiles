@@ -26,6 +26,8 @@ alias p='python'
 #---Programs
 alias viqt='nvim-qt'
 
+alias d='colordiff -u'
+
 #When quitting ranger, the terminal will cd to the last location.
 alias rg='. ranger'
 alias f='cd "$(lf -print-last-dir)"'
